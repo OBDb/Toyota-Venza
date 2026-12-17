@@ -3,3 +3,12 @@ test_cases:
 - expected_values:
     VENZA_HYBRID_BAT_IAT_1: 60.80674
   response: 74F0562180B4268
+- expected_values:
+    VENZA_HYBRID_BAT_IAT_1: 61.72226
+  response: 74F0562180B42EB
+- expected_values:
+    VENZA_HYBRID_BAT_IAT_1: 63.69305
+  response: 74F0562180B4405
+- expected_values:
+    VENZA_HYBRID_BAT_IAT_1: 65.53106
+  response: 74F0562180B450C

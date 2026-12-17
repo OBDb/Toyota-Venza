@@ -1,6 +1,12 @@
 command_id: 7D2.7DA.221F9A
 test_cases:
 - expected_values:
+    VENZA_HVBAT_C: 72.4
+    VENZA_HVBAT_V: 227
+  response: |-
+    7DA1009621F9A0E0038
+    7DA21C002D400000000
+- expected_values:
     VENZA_HVBAT_C: 70.4
     VENZA_HVBAT_V: 231
   response: |-
