@@ -1,0 +1,7 @@
+command_id: 747.74F.221F9A
+test_cases:
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 1.9
+  response: |-
+    74F1009621F9A06003D
+    74F2100001300000000
