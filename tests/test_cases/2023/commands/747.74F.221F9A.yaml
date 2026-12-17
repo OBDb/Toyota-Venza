@@ -1,7 +1,42 @@
 command_id: 747.74F.221F9A
 test_cases:
 - expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 3.6
+  response: |-
+    74F1009621F9A06003B
+    74F2140002400000000
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 6.9
+  response: |-
+    74F1009621F9A06003B
+    74F21C0004500000000
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 3.6
+  response: |-
+    74F1009621F9A06003C
+    74F2100002400000000
+- expected_values:
     VENZA_HYBRID_BAT_CURRENT: 1.9
   response: |-
     74F1009621F9A06003D
     74F2100001300000000
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 6541.7
+  response: |-
+    74F1009621F9A06003D
+    74F2100FF8900000000
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 6540.7
+  response: |-
+    74F1009621F9A06003D
+    74F21C0FF7F00000000
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 6539.2
+  response: |-
+    74F1009621F9A06003E
+    74F2140FF7000000000
+- expected_values:
+    VENZA_HYBRID_BAT_CURRENT: 6503.1
+  response: |-
+    74F1009621F9A060043
+    74F2140FE0700000000
