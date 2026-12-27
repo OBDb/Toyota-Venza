@@ -12,3 +12,7 @@ test_cases:
     VENZA_ENG_ODO_RAW: 65280
     VENZA_ENG_ODO_UNIT: MI
   response: 708076201030200FF00
+- expected_values:
+    VENZA_ENG_ODO_RAW: 65580
+    VENZA_ENG_ODO_UNIT: MI
+  response: 708076201030201002C
